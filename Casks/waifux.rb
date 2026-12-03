@@ -1,14 +1,14 @@
 cask "waifux" do
-  version "38.0.162"
+  version "38.0.163"
 
   # 按架构分发：两个包各自携带本架构的渲染器全家桶（wgpu / DXC / ffmpeg / web daemon）。
   on_arm do
-    sha256 "32b3ab655f269b2d43b45d96c4a0618441e6110a01512bdc49d6adba6a4ffa2d"
+    sha256 "642cbf4e89735476a2cef2100f705f099fef1511d77350ee25e3c92c8c1a2de2"
 
     url "https://github.com/jipika/WaifuX/releases/download/v#{version}/WaifuX-arm64.dmg"
   end
   on_intel do
-    sha256 "f38bb55f9bb208f9aae704d8ab2237cd9be8ac87683ad0dc0599fbdd7b364f51"
+    sha256 "f769614393618f6116b9db661143f590c9cefba7e96361a094d07fab1ec348a4"
 
     url "https://github.com/jipika/WaifuX/releases/download/v#{version}/WaifuX-x86_64.dmg"
   end
